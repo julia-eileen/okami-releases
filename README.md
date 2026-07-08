@@ -18,3 +18,5 @@ Builds are published under [Releases](../../releases) for Linux and macOS
 
 Okami Forge is invite-only right now. After installing, run `okami login`
 — you'll need an invited account.
+
+**New here? Read the [Quickstart](QUICKSTART.md).**
